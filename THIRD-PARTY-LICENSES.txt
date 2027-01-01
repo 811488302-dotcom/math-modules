@@ -1,4 +1,4 @@
-這六件作品的 3D 畫面使用開源專案 three.js（https://github.com/mrdoob/three.js），授權全文如下。
+這七件作品的 3D 畫面使用開源專案 three.js（https://github.com/mrdoob/three.js），授權全文如下。
 
 The MIT License
 
